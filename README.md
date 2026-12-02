@@ -23,5 +23,11 @@ It allows managing student records efficiently and stores data in a text file.
 - students.txt → Data storage file
 - Student_Report_Card_System_Full_Ultra_Report.docx → Project Report
 
+## ▶️ How to Run
+1. Compile the C++ program: `g++ Untitled1.cpp -o student_system`
+2. Run it: `./student_system` (on Windows: `student_system.exe`)
+3. Student records are stored in `students.txt` in the same folder.
+4. To view the webpage interface, open `Student_Records_ GUI_based_webpage.html` in a browser.
+
 ## 👨‍💻 Author
 Juraij Sadaqat
